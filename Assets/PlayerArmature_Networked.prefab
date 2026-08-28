@@ -2801,8 +2801,8 @@ GameObject:
   - component: {fileID: 782918563359616486}
   - component: {fileID: -6818449306335333755}
   - component: {fileID: 2224019113225718690}
-  - component: {fileID: 6378807819058047846}
-  - component: {fileID: 6009266000309830296}
+  - component: {fileID: 3921773742671661677}
+  - component: {fileID: 5167911024717841204}
   m_Layer: 8
   m_Name: PlayerArmature_Networked
   m_TagString: Player
@@ -3073,7 +3073,7 @@ MonoBehaviour:
   m_PlayerInput: {fileID: 782918563359616486}
   m_StarterAssetsInputs: {fileID: 5622919964597517311}
   m_ThirdPersonController: {fileID: 1974438913637896356}
---- !u!114 &6378807819058047846
+--- !u!114 &3921773742671661677
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3082,11 +3082,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8847125625995046265}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 82d63db7e1a224cc19a838ab111c750f, type: 3}
+  m_Script: {fileID: 11500000, guid: e96cb6065543e43c4a752faaa1468eb1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   ShowTopMostFoldoutHeaderGroup: 1
-  NetworkTransformExpanded: 1
+  NetworkTransformExpanded: 0
   AutoOwnerAuthorityTickOffset: 1
   PositionInterpolationType: 0
   RotationInterpolationType: 0
@@ -3119,7 +3119,7 @@ MonoBehaviour:
   SwitchTransformSpaceWhenParented: 0
   Interpolate: 1
   SlerpPosition: 0
---- !u!114 &6009266000309830296
+--- !u!114 &5167911024717841204
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3128,7 +3128,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8847125625995046265}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 766401be2f24444aabb6201f890b6833, type: 3}
+  m_Script: {fileID: 11500000, guid: e8d0727d5ae3244e3b569694d3912374, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   ShowTopMostFoldoutHeaderGroup: 1
